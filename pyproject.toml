@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "memory-policy-evolution"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2,<3"]
+
+[project.optional-dependencies]
+native = ["mem0ai==1.0.11"]
+
+[tool.setuptools]
+packages = ["runtime", "scoring", "optimization"]
+py-modules = ["feedback", "proposal_feedback_compat", "proposal_joint_main", "proposal_judge", "proposal_prompts", "proposal_reasons", "selection"]
